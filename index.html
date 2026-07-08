@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>منصة خدماتي الاحترافية</title>
-    <!-- تضمين مكتبة أيقونات ومكتبة حركات ناعمة -->
+    <title>منصة خدماتي الاحترافية | شغل مرتب وزين</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -13,7 +12,6 @@
             font-family: 'Tajawal', sans-serif;
             background-color: #f8fafc;
         }
-        /* حركة نبض ناعمة للزر العائم */
         @keyframes pulse-soft {
             0%, 100% { transform: scale(1); }
             50% { transform: scale(1.05); }
@@ -25,7 +23,6 @@
 </head>
 <body class="text-slate-800 antialiased overflow-x-hidden">
 
-    <!-- شريط علوي أنيق -->
     <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100 py-4 px-6 transition-all">
         <div class="max-w-5xl mx-auto flex justify-between items-center">
             <div class="flex items-center gap-2">
@@ -43,110 +40,160 @@
 
     <main class="max-w-5xl mx-auto px-4 py-8">
         
-        <!-- بطاقة الترحيب التعريفية (متحركة) -->
         <section class="bg-gradient-to-br from-indigo-900 to-slate-900 text-white rounded-3xl p-8 md:p-12 mb-12 shadow-xl relative overflow-hidden transform transition-all hover:scale-[1.01]">
             <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-indigo-600/20 rounded-full blur-2xl"></div>
             <div class="absolute -left-10 -top-10 w-40 h-40 bg-emerald-500/10 rounded-full blur-2xl"></div>
             
             <div class="relative z-10 max-w-2xl">
-                <span class="bg-indigo-500/30 text-indigo-300 text-xs font-bold px-3 py-1 rounded-full border border-indigo-500/20 uppercase tracking-wider">أهلاً بك في منصتنا</span>
-                <h1 class="text-3xl md:text-5xl font-black mt-4 leading-tight">موقع الخدمات الأكاديمية والتصميم والبحوث</h1>
-                <p class="text-slate-300 mt-4 leading-relaxed text-sm md:text-base">نقدم لكم حلولاً متكاملة ومتميزة لمساعدتكم في مسيرتكم الدراسية والمهنية بأعلى جودة وبإشراف مختصين، وبأسعار تنافسية تناسب الجميع.</p>
+                <span class="bg-indigo-500/30 text-indigo-300 text-xs font-bold px-3 py-1 rounded-full border border-indigo-500/20 uppercase tracking-wider">شغل مرتب وزين مئة بالمئة</span>
+                <h1 class="text-3xl md:text-5xl font-black mt-4 leading-tight">منصتك الشاملة للخدمات الأكاديمية والبرمجية والتصميم</h1>
+                <p class="text-slate-300 mt-4 leading-relaxed text-sm md:text-base">ننجز أعمالكم بدقة متناهية، وبإشراف متخصصين لضمان أعلى درجات التميز والاحترافية. تصفح خدماتنا واطلب الخدمة بضغطة زر واحدة!</p>
                 <div class="flex flex-wrap gap-4 mt-8">
-                    <div class="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl text-sm"><i class="fa-solid fa-circle-check text-emerald-400"></i> سرعة في التنفيذ</div>
-                    <div class="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl text-sm"><i class="fa-solid fa-circle-check text-emerald-400"></i> إتقان واحترافية</div>
+                    <div class="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl text-sm"><i class="fa-solid fa-star text-amber-400"></i> جودة عالية وضمان التعديل</div>
+                    <div class="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl text-sm"><i class="fa-solid fa-clock text-emerald-400"></i> تسليم سريع ومواعيد دقيقة</div>
                 </div>
             </div>
         </section>
 
-        <!-- عنوان قسم الخدمات -->
         <div class="text-center mb-10">
-            <h2 class="text-2xl font-bold text-slate-900">الخدمات المتاحة لكم</h2>
-            <p class="text-slate-500 text-sm mt-2">اضغط على أي خدمة لطلبها مباشرة ومناقشة التفاصيل عبر الواتساب</p>
+            <h2 class="text-2xl font-bold text-slate-900">دليل الخدمات المتاحة</h2>
+            <p class="text-slate-500 text-sm mt-2">اختر الخدمة المطلوبة للتواصل المباشر عبر الواتساب ومناقشة التفاصيل</p>
         </div>
 
-        <!-- شبكة الخدمات (كروت تفاعلية تتحرك عند التمرير) -->
-        <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-            <!-- الخدمة 1: إعداد البحوث -->
             <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                 <div>
                     <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-4 font-bold text-xl group-hover:bg-blue-600 group-hover:text-white transition-all">
-                        <i class="fa-solid fa-book-open"></i>
+                        <i class="fa-solid fa-book-bookmark"></i>
                     </div>
-                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">إعداد البحوث والتقارير</h3>
-                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">كتابة وتنسيق البحوث الجامعية والتقارير الأكاديمية والمشاريع وفقاً للشروط والضوابط العلمية المعتمدة (APA) وبخلو تام من الانتحال.</p>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">أبحاث علمية</h3>
+                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">إعداد صياغة وكتابة الأبحاث العلمية الرصينة وفق المناهج الأكاديمية والتوثيق المعتمد بخلو تام من السرقة الأدبية.</p>
                 </div>
                 <div class="mt-6">
-                    <a href="https://wa.me/967776280186?text=مرحباً،%20أريد%20طلب%20خدمة%20إعداد%20البحوث%20والتقارير" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
-                        <i class="fa-brands fa-whatsapp text-lg"></i> طلب الخدمة الآن
+                    <a href="https://wa.me/967776280186?text=مرحباً،%20أريد%20طلب%20خدمة%20إعداد%20الأبحاث%20العلمية" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> اطلبها الآن
                     </a>
                 </div>
             </div>
 
-            <!-- الخدمة 2: السير الذاتية -->
             <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                 <div>
                     <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center mb-4 font-bold text-xl group-hover:bg-purple-600 group-hover:text-white transition-all">
-                        <i class="fa-solid fa-id-card"></i>
+                        <i class="fa-solid fa-file-pen"></i>
                     </div>
-                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">تصميم السير الذاتية (CV)</h3>
-                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">تصميم سير ذاتية احترافية وجذابة باللغتين العربية والإنجليزية متوافقة مع أنظمة الفرز الذكي (ATS) لزيادة فرص قبولك الوظيفي.</p>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">واجبات وتكاليف</h3>
+                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">مساعدة شاملة في حل وتجهيز كافة الواجبات والأنشطة الأكاديمية والتكاليف الدورية بأسلوب منظم يضمن الدرجة الكاملة.</p>
                 </div>
                 <div class="mt-6">
-                    <a href="https://wa.me/967776280186?text=مرحباً،%20أريد%20طلب%20خدمة%20تصميم%20السيرة%20الذاتية" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
-                        <i class="fa-brands fa-whatsapp text-lg"></i> طلب الخدمة الآن
+                    <a href="https://wa.me/967776280186?text=مرحباً،%20أريد%20طلب%20مساعدة%20في%20حل%20الواجبات%20والتكاليف" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> اطلبها الآن
                     </a>
                 </div>
             </div>
 
-            <!-- الخدمة 3: البوسترات والمنشورات -->
-            <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
-                <div>
-                    <div class="w-12 h-12 bg-amber-50 text-amber-600 rounded-xl flex items-center justify-center mb-4 font-bold text-xl group-hover:bg-amber-600 group-hover:text-white transition-all">
-                        <i class="fa-solid fa-palette"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">تصميم البوسترات والمنشورات</h3>
-                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">ابتكار تصاميم جرافيك إبداعية، بوسترات علمية، منشورات لمنصات التواصل الاجتماعي، وشعارات تعبر عن هويتك بأسلوب عصري فريد.</p>
-                </div>
-                <div class="mt-6">
-                    <a href="https://wa.me/967776280186?text=مرحباً،%20أريد%20طلب%20خدمة%20تصميم%20البوسترات%20والمنشورات" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
-                        <i class="fa-brands fa-whatsapp text-lg"></i> طلب الخدمة الآن
-                    </a>
-                </div>
-            </div>
-
-            <!-- الخدمة 4: متابعة البلاك بورد -->
             <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                 <div>
                     <div class="w-12 h-12 bg-rose-50 text-rose-600 rounded-xl flex items-center justify-center mb-4 font-bold text-xl group-hover:bg-rose-600 group-hover:text-white transition-all">
-                        <i class="fa-solid fa-chalkboard-user"></i>
+                        <i class="fa-solid fa-user-graduate"></i>
                     </div>
-                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">متابعة مواد البلاك بورد</h3>
-                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">مساعدة الطلاب وتنظيم متابعة الواجبات والأنشطة، والتحضير الدوري على منصات التعليم الإلكتروني (Blackboard) لضمان تفوقك الدراسي.</p>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">مشاريع تخرج</h3>
+                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">إسناد كامل لمشاريع التخرج من الفكرة واختيار العنوان وحتى صياغة الفصول، الاستبيانات، والنتائج مع التجهيز للمناقشة.</p>
                 </div>
                 <div class="mt-6">
-                    <a href="https://wa.me/967776280186?text=مرحباً،%20أريد%20طلب%20خدمة%20متابعة%20مواد%20البلاك%20بورد" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
-                        <i class="fa-brands fa-whatsapp text-lg"></i> طلب الخدمة الآن
+                    <a href="https://wa.me/967776280186?text=مرحباً،%20أود%20الاستفسار%20وطلب%20خدمة%20مشاريع%20التخرج" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> اطلبها الآن
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="w-12 h-12 bg-teal-50 text-teal-600 rounded-xl flex items-center justify-center mb-4 font-bold text-xl group-hover:bg-teal-600 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">تقارير + خرائط</h3>
+                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">إعداد وكتابة التقارير الميدانية والفنية وتصميم الخرائط الجغرافية والهندسية المتخصصة بدقة متناهية وبأدوات متطورة.</p>
+                </div>
+                <div class="mt-6">
+                    <a href="https://wa.me/967776280186?text=مرحباً،%20أريد%20طلب%20خدمة%20إعداد%20التقارير%20والخرائط" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> اطلبها الآن
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="w-12 h-12 bg-amber-50 text-amber-600 rounded-xl flex items-center justify-center mb-4 font-bold text-xl group-hover:bg-amber-600 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-display"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">برزنتيشن احترافي</h3>
+                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">صناعة عروض تقديمية خطافية وجذابة (Presentation) للمناقشات والشركات تلفت انظار المقيّمين والحضور وتلخص المحتوى بذكاء.</p>
+                </div>
+                <div class="mt-6">
+                    <a href="https://wa.me/967776280186?text=مرحباً،%20أريد%20طلب%20تصميم%20برزنتيشن%20احترافي" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> اطلبها الآن
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="w-12 h-12 bg-sky-50 text-sky-600 rounded-xl flex items-center justify-center mb-4 font-bold text-xl group-hover:bg-sky-600 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">مشاريع برمجية ومواقع</h3>
+                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">بناء وبرمجة المواقع الإلكترونية، تطبيقات الهواتف الذكية، حل الأكواد والمشاريع البرمجية لمختلف لغات البرمجة بكفاءة.</p>
+                </div>
+                <div class="mt-6">
+                    <a href="https://wa.me/967776280186?text=مرحباً،%20لدي%20مشروع%20برمجي%20/%20طلب%20تجهيز%20موقع" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> اطلبها الآن
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="w-12 h-12 bg-cyan-50 text-cyan-600 rounded-xl flex items-center justify-center mb-4 font-bold text-xl group-hover:bg-cyan-600 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">مونتاج وتصاميم 2D / 3D</h3>
+                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">تحرير الفيديوهات والمونتاج الاحترافي، ابتكار تصاميم جرافيك ثنائية وثلاثية الأبعاد وبوسترات علمية تعبر عن أفكارك بهوية بصرية ممتازة.</p>
+                </div>
+                <div class="mt-6">
+                    <a href="https://wa.me/967776280186?text=مرحباً،%20أريد%20طلب%20خدمة%20مونتاج%20أو%20تصاميم%202D/3D" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> اطلبها الآن
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="w-12 h-12 bg-orange-50 text-orange-600 rounded-xl flex items-center justify-center mb-4 font-bold text-xl group-hover:bg-orange-600 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-file-powerpoint"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">عروض بوربوينت (PowerPoint)</h3>
+                    <p class="text-slate-500 text-sm mt-2 leading-relaxed">تنسيق وتصميم شرائح PowerPoint مميزة بحركات تفاعلية وانتقالات حديثة تتناسب تماماً مع البحوث والمشاريع الجامعية.</p>
+                </div>
+                <div class="mt-6">
+                    <a href="https://wa.me/967776280186?text=مرحباً،%20أريد%20طلب%20تجهيز%20عروض%20بوربوينت" target="_blank" class="w-full bg-slate-50 text-slate-700 hover:bg-emerald-500 hover:text-white px-4 py-3 rounded-xl font-medium text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> اطلبها الآن
                     </a>
                 </div>
             </div>
 
         </section>
 
-        <!-- قسم آراء أو عبارة ختامية -->
         <section class="mt-12 bg-white rounded-2xl p-6 text-center border border-slate-100 shadow-sm">
-            <p class="text-slate-600 font-medium text-sm">💡 هل لديك طلب خاص أو خدمة غير مدرجة؟ تواصل معنا مباشرة وسنقوم بتنفيذها لك بدقة.</p>
+            <p class="text-slate-600 font-medium text-sm">💡 هل تبحث عن تعديل خاص أو مشروع بمواصفات معقدة؟ تواصل معنا مباشرة، شغلنا مرتب وزين ويريح خاطرك!</p>
         </section>
 
     </main>
 
-    <!-- تذييل الصفحة -->
     <footer class="bg-white border-t border-slate-100 mt-20 py-6 text-center text-xs text-slate-400">
         <p>© 2026 جميع الحقوق محفوظة لـ منصة خدماتي.</p>
     </footer>
 
-    <!-- زر واتساب عائم ومتحرك يجذب الانتباه في زاوية الشاشة -->
     <a href="https://wa.me/967776280186" target="_blank" class="fixed bottom-6 left-6 bg-emerald-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:bg-emerald-600 transition-all z-50 animate-pulse-soft text-2xl active:scale-90">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
